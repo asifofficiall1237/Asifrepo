@@ -34,6 +34,7 @@ public class BaseClass {
         if (driver != null){
             driver.quit();
             driver = null;
+
         }
     }
     public void enterText(By locator, String value){
