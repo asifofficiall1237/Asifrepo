@@ -31,4 +31,12 @@ public class Login {
     public WebElement getLogin() {
         return login;
     }
+
+    @FindBy(id = "username_show")
+    private WebElement welcomeText;
+
+    public WebElement getWelcomeText() {
+        return welcomeText;
+    }
+
 }
