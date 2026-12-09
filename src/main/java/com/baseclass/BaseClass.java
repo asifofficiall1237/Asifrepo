@@ -25,7 +25,9 @@ public class BaseClass {
     protected JavascriptExecutor js;
 
     public BaseClass(WebDriver driver) {
+        this.driver = driver;
     }
+
 
     // ==================================================
     // 01. BROWSER INITIALIZATION
@@ -74,6 +76,7 @@ public class BaseClass {
         }
         wait = new WebDriverWait(driver, Duration.ofSeconds(seconds));
     }
+
 
     /**
      * Maximizes the browser to provide a larger viewport.

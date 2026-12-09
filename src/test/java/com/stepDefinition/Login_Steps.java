@@ -39,10 +39,13 @@ public class Login_Steps extends BaseClass {
         login.getLogin().click();
 
     }
-    @Then("the user should be successfully logged in")
-    public void the_user_should_be_successfully_logged_in() {
-        login.getWelcomeText().isDisplayed();
-        driver.quit();
+    @When("the user clicks Forgot Password")
+    public void the_user_clicks_forgot_password(){
+        login.getForgotPasswordLink().click();
     }
 
+    @When("the user create new login")
+    public void the_user_create_new_login(){
+        login.getNewUserRegisterLink().click();
+    }
 }

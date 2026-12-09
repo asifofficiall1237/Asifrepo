@@ -1,4 +1,6 @@
 package com.stepDefinition;
 
-public class search_Steps {
-}
+import com.baseclass.BaseClass;
+import com.pageObjectModel.SearchPage;
+import io.cucumber.java.en.Then;
+

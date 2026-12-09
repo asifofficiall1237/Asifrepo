@@ -20,6 +20,14 @@ public class Login {
     @FindBy(id = "login")
     private WebElement login;
 
+    @FindBy(linkText = "Forgot Password?")
+    private WebElement ForgotPasswordLink;
+
+    @FindBy(linkText = "New User Register Here")
+    private WebElement NewUserRegisterLink;
+
+
+
     public WebElement getUsername() {
         return username;
     }
@@ -32,11 +40,11 @@ public class Login {
         return login;
     }
 
-    @FindBy(id = "username_show")
-    private WebElement welcomeText;
-
-    public WebElement getWelcomeText() {
-        return welcomeText;
+    public WebElement getForgotPasswordLink() {
+        return ForgotPasswordLink;
     }
 
+    public WebElement getNewUserRegisterLink() {
+        return NewUserRegisterLink;
+    }
 }
