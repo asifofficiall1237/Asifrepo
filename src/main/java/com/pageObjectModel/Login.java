@@ -27,7 +27,6 @@ public class Login {
     private WebElement NewUserRegisterLink;
 
 
-
     public WebElement getUsername() {
         return username;
     }

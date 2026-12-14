@@ -3,10 +3,17 @@ Feature: Adactin Hotel Application Login
   I want to login to the Adactin Hotel application
   So that I can access the hotel booking features
 
-  @ValidLogin
-  Scenario: Login with valid credentials
+
+  Scenario: Login and search for a hotel
     When the user enters a valid username
     And the user enters a valid password
     And the user clicks the Login button
-    Then the user should be successfully logged in
-
+    When the user selects Sydney from the location dropdown
+    And the user select Hotel Creek from the hotel dropdown
+    And the user select Standard from Room Type dropdown
+    And the user select 1 room from No of Rooms type dropdown
+    And the user enters check in date
+    And the user enters check out date
+    And the user select 1 one from Adult per Room type dropdown
+    And the user select 1 one from Children per Room type dropdown
+    And the user clicks the Search button
