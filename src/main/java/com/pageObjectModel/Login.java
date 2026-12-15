@@ -28,22 +28,27 @@ public class Login {
 
 
     public WebElement getUsername() {
+
         return username;
     }
 
     public WebElement getPassword() {
+
         return password;
     }
 
     public WebElement getLogin() {
+
         return login;
     }
 
     public WebElement getForgotPasswordLink() {
+
         return ForgotPasswordLink;
     }
 
     public WebElement getNewUserRegisterLink() {
+
         return NewUserRegisterLink;
     }
 }

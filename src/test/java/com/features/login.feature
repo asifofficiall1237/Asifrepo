@@ -17,3 +17,15 @@ Feature: Adactin Hotel Application Login
     And the user select 1 one from Adult per Room type dropdown
     And the user select 1 one from Children per Room type dropdown
     And the user clicks the Search button
+    When the user select the Hotel radio button
+    And the user click the Continue button
+    When the user enters a FirstName
+    And the user enters a LastName
+    And the user enters a Address
+    And the user enters a CardNo
+    And the user Select the CC type
+    When the user Select the ExpiryMonth
+    When the user Select the ExpiryYear
+    When the user Enter the Cvv
+    When the user click on book now
+
