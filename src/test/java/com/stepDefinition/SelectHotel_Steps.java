@@ -1,14 +1,14 @@
 package com.stepDefinition;
 
 import com.baseclass.BaseClass;
-import com.pageObjectModel.SHotel;
+import com.pageObjectModel.SelectHotel;
 import io.cucumber.java.en.When;
 
-public class SHotel_Steps extends BaseClass {
+public class SelectHotel_Steps extends BaseClass {
 
-    private SHotel sHotel;
+    private SelectHotel sHotel;
 
-    public SHotel_Steps() {
+    public SelectHotel_Steps() {
         super();
     }
 
@@ -22,12 +22,12 @@ public class SHotel_Steps extends BaseClass {
         getSHotel().clickContinue();
     }
 
-    private SHotel getSHotel() {
+    private SelectHotel getSHotel() {
         if (getDriver() == null) {
             throw new IllegalStateException("Browser has not been launched");
         }
         if (sHotel == null) {
-            sHotel = new SHotel(getDriver());
+            sHotel = new SelectHotel(getDriver());
         }
         return sHotel;
     }

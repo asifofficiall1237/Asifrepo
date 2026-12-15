@@ -5,7 +5,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-public class SHotel {
+public class SelectHotel {
 
     @FindBy(id = "radiobutton_0")
     private WebElement radiobutton_0;
@@ -13,7 +13,7 @@ public class SHotel {
     @FindBy(id = "continue")
     private WebElement continueButton;
 
-    public SHotel(WebDriver driver) {
+    public SelectHotel(WebDriver driver) {
         PageFactory.initElements(driver, this);
     }
 
